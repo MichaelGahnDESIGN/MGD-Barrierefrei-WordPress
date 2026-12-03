@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.5.2] - 2026-12-03
+
+- Einheitlicher Seitenkopf und ruhige Farben (Schwarz, Weiss, Rot).
+
 ## [2.5.1] - 2026-12-03
 
 - Eigene Primärfarbe aus MGD Tools jetzt auch auf Knöpfen, Schildern und Links, im Dunkel-Modus automatisch gut lesbar.

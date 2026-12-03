@@ -116,11 +116,8 @@ final class MGD_Barrierefrei_Settings
         $s = $this->all();
         settings_errors('mgd_barrierefrei');
         ?>
-        <div class="wrap mgd-a11y-admin">
-          <header class="mgd-a11y-admin__hero">
-            <div><span class="mgd-a11y-admin__eyebrow">MGD Plugin Collection</span><h1>Barrierefreiheit</h1><p>Bedienhilfe, klare Einstellungen und ein anpassbarer Entwurf für deine Erklärung zur Barrierefreiheit.</p></div>
-            <div class="mgd-a11y-admin__status"><span aria-hidden="true"></span><strong>Datensparsam</strong><small>Keine Analyse, keine externen Ressourcen im Frontend</small></div>
-          </header>
+        <?php // Seitenkopf kommt jetzt vom Baukasten ?>
+        <div class="mgd-a11y-admin">
           <form method="post" class="mgd-a11y-form">
             <?php wp_nonce_field('mgd_barrierefrei_save'); ?>
             <input type="hidden" name="mgd_barrierefrei_save" value="1">
