@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.5.3] - 2026-12-07
+
+- Neuer Baukasten 1.22.6: Farben, Hell/Dunkel und Knöpfe wie in den anderen MGD-Plugins.
+
 ## [2.5.2] - 2026-12-03
 
 - Einheitlicher Seitenkopf und ruhige Farben (Schwarz, Weiss, Rot).
