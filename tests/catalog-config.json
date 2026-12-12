@@ -1,6 +1,6 @@
 {
   "runtime": "mgd-barrierefrei-wordpress",
   "main": "mgd-barrierefrei-wordpress.php",
-  "version": "2.5.3",
+  "version": "2.5.4",
   "slug": "mgd-barrierefrei"
 }

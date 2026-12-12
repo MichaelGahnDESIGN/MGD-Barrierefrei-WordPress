@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.5.4] - 2026-12-12
+
+- Neuer Kasten "MGD Tools" unter Dashboard > Aktualisierungen: nach MGD-Updates suchen und die Seite mit einem Klick im Lizenzsystem eintragen (Baukasten 1.23.0).
+- Der Kasten zeigt, ob die Domain bestätigt ist und welche privaten Produkte noch keine Freigabe haben.
+- Aufräumarbeiten.
+
 ## [2.5.3] - 2026-12-07
 
 - Neuer Baukasten 1.22.6: Farben, Hell/Dunkel und Knöpfe wie in den anderen MGD-Plugins.
