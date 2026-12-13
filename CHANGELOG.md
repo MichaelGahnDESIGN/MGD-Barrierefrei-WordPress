@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.5.8] - 2026-12-13
+
+- Behoben: Der Knopf Exportieren auf der Seite Konfiguration lädt jetzt die Datei. Baukasten 1.26.1.
+
 ## [2.5.7] - 2026-12-13
 
 - Neu: Unter MGD Tools gibt es jetzt die Seite "Konfiguration". Du kannst deine Einstellungen zur Darstellung der Bedienhilfe als Datei sichern und wieder einspielen. Vor dem Einspielen siehst du, was sich ändert, und kannst jede Änderung einzeln annehmen. Der alte Stand wird als Snapshot (Sicherungskopie) gespeichert, die letzten 10. Lizenzschlüssel, Zugangsdaten, Kontaktangaben und die Angaben zur Erklärung sind nie in der Datei.

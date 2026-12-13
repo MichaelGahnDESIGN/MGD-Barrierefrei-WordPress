@@ -3,7 +3,7 @@ Contributors: michaelgahndesign
 Tags: accessibility, accessibility statement
 Requires at least: 6.5
 Requires PHP: 8.1
-Stable tag: 2.5.7
+Stable tag: 2.5.8
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -29,6 +29,9 @@ Updates kommen ab 1.6.0 über theme.michael-gahn.de. Vor der Installation werden
 4. Den erzeugten Seitenentwurf inhaltlich prüfen und erst anschließend veröffentlichen.
 
 == Changelog ==
+
+= 2.5.8 =
+* Behoben: Der Knopf Exportieren auf der Seite Konfiguration lädt jetzt die Datei. Baukasten 1.26.1.
 
 = 2.5.7 =
 * Neu: Unter MGD Tools > Konfiguration kannst du die Darstellungs-Einstellungen als Datei sichern und wieder einspielen. Kontaktangaben sind nie in der Datei.
