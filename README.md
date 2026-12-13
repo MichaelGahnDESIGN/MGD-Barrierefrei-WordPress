@@ -6,6 +6,10 @@ Kostenloses WordPress-Plugin für eine lokal arbeitende Bedienhilfe, eine anpass
 
 > Die Bedienhilfe kann einzelne Darstellungspräferenzen erleichtern. Sie ersetzt weder eine barrierefreie Gestaltung noch Tests mit echten Nutzerinnen und Nutzern. Der erzeugte Erklärungstext ist ein Entwurf und keine Rechtsberatung.
 
+## Neu in 2.5.7
+
+- Neue Seite **MGD Tools > Konfiguration**: Einstellungen als Datei sichern und wieder einspielen. Du siehst vorher, was sich ändert, und nimmst jede Änderung einzeln an. Mit einem Snapshot (Sicherungskopie) gehst du zurück. Lizenzschlüssel, Zugangsdaten, Kontaktangaben und die Angaben zur Erklärung sind nie in der Datei.
+
 ## Funktionen
 
 - gut erreichbarer Schalter mit tastaturbedienbarem Modal und sichtbarem Fokus

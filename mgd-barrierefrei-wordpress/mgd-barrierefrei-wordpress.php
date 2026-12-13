@@ -3,7 +3,7 @@
  * Plugin Name: MGD Barrierefrei
  * Plugin URI: https://theme.michael-gahn.de/plugins/plugin-barrierefrei-wordpress
  * Description: Bedienhilfe für Besucher und Generator für die Erklärung zur Barrierefreiheit, ohne Tracker.
- * Version: 2.5.6
+ * Version: 2.5.7
  * Requires at least: 6.5
  * Requires PHP: 8.1
  * Author: Michael Gahn DESIGN
@@ -18,7 +18,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('MGD_BARRIEREFREI_VERSION', '2.5.6');
+define('MGD_BARRIEREFREI_VERSION', '2.5.7');
 define('MGD_BARRIEREFREI_FILE', __FILE__);
 define('MGD_BARRIEREFREI_DIR', plugin_dir_path(__FILE__));
 define('MGD_BARRIEREFREI_URL', plugin_dir_url(__FILE__));
@@ -50,6 +50,14 @@ $mgd_updater = \Mgd\Barrierefrei\Kit\Platform\WordPress\Setup::updater(__FILE__,
     'settings' => ['page' => 'mgd-barrierefrei', 'legacy' => ['mgd-barrierefrei-info'], 'title' => 'Barrierefrei', 'cap' => 'manage_options', 'frame' => true, 'intro' => 'Hier stellst du Barrierefrei ein.', 'render' => static function (): void { MGD_Barrierefrei_Settings::$instance?->page(); }],
     'license' => false,
 ]);
+
+// Konfig sichern (Export/Import/Snapshots) unter MGD Tools - nur Darstellung, Kontaktdaten bleiben draussen
+\Mgd\Barrierefrei\Kit\Platform\WordPress\Setup::config('mgd-barrierefrei-wordpress', 'MGD Barrierefrei', 'wordpress', MGD_BARRIEREFREI_VERSION, MGD_BARRIEREFREI_DIR . 'config/optionen.json', MGD_Barrierefrei_Settings::OPTION_NAME, null,
+    static function (array $werte): ?array {
+        $clean = MGD_Barrierefrei_Settings::sanitize(array_merge(MGD_Barrierefrei_Settings::defaults(), $werte), MGD_Barrierefrei_Settings::defaults());
+        // nur vorhandene Felder zurück
+        return array_merge($werte, array_intersect_key($clean, $werte));
+    });
 
 add_action('plugins_loaded', static function (): void {
     $settings = new MGD_Barrierefrei_Settings();

@@ -79,11 +79,23 @@ final class MGD_Barrierefrei_Settings
 
         $raw = wp_unslash($_POST['mgd_barrierefrei'] ?? []);
         $raw = is_array($raw) ? $raw : [];
-        $current = $this->all();
+        $next = self::sanitize($raw, $this->all());
+        update_option(self::OPTION_NAME, $next, false);
+        add_settings_error('mgd_barrierefrei', 'saved', 'Die Einstellungen wurden gespeichert.', 'updated');
+    }
+
+    /**
+     * @param array<string, mixed> $raw
+     * @param array<string, mixed> $current
+     * @return array<string, mixed>
+     */
+    // Bereinigung für Formular + Konfig Import
+    public static function sanitize(array $raw, array $current): array
+    {
         $colors = sanitize_hex_color((string) ($raw['accent_color'] ?? ''));
         $date = sanitize_text_field((string) ($raw['statement_date'] ?? ''));
 
-        $next = [
+        return [
             'enabled' => !empty($raw['enabled']),
             'button_label' => sanitize_text_field((string) ($raw['button_label'] ?? $current['button_label'])),
             'button_label_en' => sanitize_text_field((string) ($raw['button_label_en'] ?? $current['button_label_en'])),
@@ -104,8 +116,6 @@ final class MGD_Barrierefrei_Settings
             'known_barriers' => sanitize_textarea_field((string) ($raw['known_barriers'] ?? '')),
             'statement_date' => preg_match('/^\d{4}-\d{2}-\d{2}$/', $date) === 1 ? $date : gmdate('Y-m-d'),
         ];
-        update_option(self::OPTION_NAME, $next, false);
-        add_settings_error('mgd_barrierefrei', 'saved', 'Die Einstellungen wurden gespeichert.', 'updated');
     }
 
     public function page(): void

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "product": "mgd-barrierefrei-wordpress",
+  "options": [
+    { "id": "enabled", "type": "bool", "default": true, "exportable": true },
+    { "id": "button_label", "type": "string", "default": "Barrierefreiheit", "maxLength": 80, "exportable": true },
+    { "id": "button_label_en", "type": "string", "default": "Accessibility", "maxLength": 80, "exportable": true },
+    { "id": "default_lang", "type": "enum", "enum": ["auto", "de", "en"], "default": "auto", "exportable": true },
+    { "id": "default_theme", "type": "enum", "enum": ["auto", "light", "dark"], "default": "auto", "exportable": true },
+    { "id": "offset", "type": "int", "min": 0, "max": 200, "default": 0, "exportable": true },
+    { "id": "position", "type": "enum", "enum": ["left", "right"], "default": "left", "exportable": true },
+    { "id": "accent_color", "type": "color", "default": "#c8171f", "exportable": true },
+    { "id": "panel_title", "type": "string", "default": "Einstellungen für bessere Lesbarkeit", "maxLength": 120, "exportable": true }
+  ]
+}
