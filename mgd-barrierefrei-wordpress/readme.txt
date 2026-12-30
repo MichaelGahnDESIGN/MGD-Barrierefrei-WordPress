@@ -3,13 +3,13 @@ Contributors: michaelgahndesign
 Tags: accessibility, accessibility statement
 Requires at least: 6.5
 Requires PHP: 8.1
-Stable tag: 2.5.11
+Stable tag: 2.5.12
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Lokale Bedienhilfe und ein bearbeitbarer Entwurf der Erklärung zur Barrierefreiheit.
 
-Meldet sich höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID). Abschaltbar in den Einstellungen.
+Automatische Updates sind ab Werk aus. Nur wenn du sie einschaltest, meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID).
 
 == Description ==
 
@@ -43,14 +43,14 @@ Updates kommen ab 1.6.0 über theme.michael-gahn.de. Vor der Installation werden
 
 = 1.6.0 =
 * Brückenversion: Updates jetzt über theme.michael-gahn.de mit Prüfung von Größe und Prüfsumme. Der alte Update-Weg über GitHub ist abgeschaltet. Automatische Updates bleiben aus, bis du sie selbst einschaltest.
-* Neue Seite „Info und Updates“ mit Version, Update-Stand, weiteren Plugins und dem Schalter „Installation melden“.
+* Neue Seite „Info und Updates“ mit Version, Update-Stand, weiteren Plugins und dem Schalter „Automatische Updates“.
 * Beim Löschen des Plugins wird die Installation bei theme.michael-gahn.de abgemeldet. Deine Einstellungen bleiben unverändert.
 
 = 1.5.1 =
 * Eigener Produktname mgd-barrierefrei-wordpress für die Anmeldung, damit WordPress-Installationen getrennt gezählt werden. Das Release enthält zusätzlich eine ZIP-Datei mit Versionsnummer im Namen.
 
 = 1.5.0 =
-* Neu: Anmeldung der Installation (Free-Lizenz). Meldet sich höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID). Abschaltbar in den Einstellungen. Das Plugin funktioniert auch ohne Meldung genauso weiter.
+* Neu: Anmeldung der Installation (Free-Lizenz). Automatische Updates sind ab Werk aus. Nur wenn du sie einschaltest, meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID). Das Plugin funktioniert auch ohne Meldung genauso weiter.
 
 = 1.4.0 =
 * Gemeinsame Versionsnummer 1.4.0 für alle Produkte von Michael Gahn DESIGN. Keine Änderung an den Funktionen.

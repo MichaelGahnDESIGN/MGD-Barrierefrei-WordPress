@@ -217,8 +217,8 @@ final class MGD_Barrierefrei_Settings
           <form method="post" action="<?= esc_url(admin_url('admin-post.php')) ?>" class="mgd-a11y-create">
             <?php wp_nonce_field('mgd_barrierefrei_create_statement_page'); ?><input type="hidden" name="action" value="mgd_barrierefrei_create_statement_page"><button class="button button-secondary" type="submit">Erklärung als Seite erstellen oder aktualisieren</button>
           </form>
-          <?php // Schalter Installation melden steht unter MGD Tools (Baukasten) ?>
-          <p id="mgd-install"><a href="<?= esc_url(\Mgd\Barrierefrei\Kit\Platform\WordPress\Tools::url()) ?>">Info, Updates und Installation melden</a></p>
+          <?php // Schalter Automatische Updates steht unter MGD Tools (Baukasten) ?>
+          <p id="mgd-install"><a href="<?= esc_url(\Mgd\Barrierefrei\Kit\Platform\WordPress\Tools::url()) ?>">Info und automatische Updates</a></p>
         </div>
         <?php
     }

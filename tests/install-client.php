@@ -9,7 +9,7 @@ $check = static function (bool $ok, string $name) use (&$fail): void {
     echo ($ok ? 'OK   ' : 'FAIL ') . $name . "\n";
     $fail += $ok ? 0 : 1;
 };
-$kurz = 'Meldet sich höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID). Abschaltbar in den Einstellungen.';
+$kurz = 'Automatische Updates sind ab Werk aus. Nur wenn du sie einschaltest, meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID).';
 $main = (string) file_get_contents($base . 'mgd-barrierefrei-wordpress.php');
 $readme = (string) file_get_contents($base . 'readme.txt');
 $settings = (string) file_get_contents($base . 'includes/class-mgd-barrierefrei-settings.php');
@@ -28,7 +28,7 @@ foreach (['Transport', 'Response', 'Store', 'CallbackStore', 'CurlTransport', 'I
 }
 $v = '';
 $c = \Mgd\Barrierefrei\Kit\Install\Factory::create(new \Mgd\Barrierefrei\Kit\Install\CallbackStore(static function () use (&$v): mixed { return $v; }, static function (string $n) use (&$v): void { $v = $n; }), 'mgd-barrierefrei-wordpress', 'wordpress', '2.5.2', 'example.org');
-$check($c->isEnabled(), 'ab Werk an');
+$check(!$c->isEnabled(), 'automatische Updates ab Werk aus (Kit 1.37)');
 $c->setEnabled(false);
 $check(!$c->isEnabled() && $c->ping(true) === false, 'aus = sendet nichts');
 exit($fail === 0 ? 0 : 1);

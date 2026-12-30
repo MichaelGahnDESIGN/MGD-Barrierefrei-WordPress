@@ -7,7 +7,7 @@
    - die installierte Version,
    - ob es ein Update gibt,
    - weitere Plugins von Michael Gahn DESIGN (ab 1.6.1 mit Suche, Filtern und Knopf „Installieren“),
-   - den Schalter **Installation melden**.
+   - den Schalter **Automatische Updates**.
 3. Updates installierst du wie gewohnt unter **Plugins**. Vorher werden Größe und Prüfsumme der Datei geprüft.
 4. Automatische Updates bleiben aus, bis du sie selbst einschaltest.
 
